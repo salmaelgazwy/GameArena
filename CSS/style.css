@@ -1,0 +1,688 @@
+@font-face{
+    font-family: "Chakra Petch";
+    src: url(../fonts/ChakraPetch-Regular.ttf);
+}
+@font-face{
+    src:url(../fonts/DaysOne-Regular.ttf) ;
+    font-family: "Days One";
+}
+
+:root{
+    --primary-color:#CBFE1C;
+    --secondary-color:#1F2937 ;
+   
+
+
+}
+body{
+    background-color:#0B0E13 ;
+    
+    font-family: "Chakra Petch", sans-serif;
+   
+   
+}
+
+
+.navbar-brand{
+    color: var(--primary-color);
+     pointer-events: none;
+     font-size: 1.25rem;
+}
+.navbar-dark .navbar-nav .nav-link.active{
+    color: var(--primary-color);
+}
+.nav-item .nav-link{
+    color: white;
+    transition: 0.5s all;
+    
+}
+.nav-item:hover .nav-link{
+    color: var(--primary-color);
+}
+.UI-icon{
+color: white;
+cursor: pointer;
+transition: 0.1s all;
+}
+.UI-icon:hover{
+color: var(--primary-color);
+}
+.btn-signin{
+    background-color: var(--primary-color);
+    color: #0B0E13;
+    font-weight: 600;
+    transition: 0.5s all;
+    
+
+}
+
+/* header */
+#header{
+    background-image:linear-gradient(rgba(0,0,0,0.9),rgba(0,0,0,0.8)), url(./images/hero-bg.jpg);
+    background-size: cover;
+    height: 110vh;
+    background-position: center;
+}
+.hero-img img{
+    border:3px solid var(--primary-color);
+}
+h1{
+    font-size: 3.75rem;
+    font-family: "Days One", sans-serif;
+}
+h1 span{
+    color: var(--primary-color);
+}
+#header p{
+    color: #D5D8E0;
+}
+.btn-cta{
+  background-color: var(--primary-color);
+  position: relative;
+  overflow: hidden;
+  color: white;
+}
+
+.btn-cta{
+  background-color: var(--primary-color);
+  position: relative;
+  overflow: hidden;
+  transition: 0.1s all;
+  color: white;
+}
+
+.btn-cta::after{
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0px;
+  bottom: 0;
+  right: 0;
+background-color: transparent;
+background-image: linear-gradient(
+    120deg,
+    transparent 30%,
+    rgba(255,255,255,0.2),
+    transparent 70%
+  );
+  transform: translateX(-200px);
+
+  transition: 0.5s all;
+}
+
+.btn-cta:hover::after{
+  transform: translateX(0);
+  background-color: rgba(0,0,0,0.1);
+
+}
+.btn-cta-outline{
+    color: var(--primary-color);
+    border: 1px solid var(--primary-color);
+    background-color: transparent;
+}
+.winner-cup{
+    color: var(--primary-color);
+}
+.counter-badge{
+    background-color:#0B0E13 ;
+    border: 1px solid #364153 ;
+    position: absolute;
+    bottom: 5px;
+    left: -50px;
+    bottom: -30px;
+}
+.hero-img{
+    position: relative;
+    
+}
+.counter-p p:first-child{
+   font-size: 0.8rem;
+} 
+.counter-p p:last-child{
+   font-size: 1.25rem;
+} 
+/* latest games */
+#latest-games{
+    background-color:#0B0E13 ;
+    overflow:auto;
+}
+
+#latest-games h2{
+    font-family: "Days One", sans-serif;
+font-size: 3rem;
+}
+#latest-games p{
+color: var(--primary-color);
+position: relative;
+}
+#latest-games p::after{
+position: absolute;
+content: "";
+background: linear-gradient(
+  90deg,
+  #CBFE1C 0%,
+  rgba(203, 254, 28, 0.6) 50%,
+  transparent 100%
+);
+width: 70px;
+height: 2px;
+top: 10px;
+transform: translateX(10px);
+
+
+}
+#latest-games p::before{
+position: absolute;
+content: "";
+background: linear-gradient(
+  270deg,
+  #CBFE1C 0%,
+  rgba(203, 254, 28, 0.6) 50%,
+  transparent 100%
+);
+width: 70px;
+height: 2px;
+top: 10px;
+transform: translateX(-80px);
+
+
+}
+.list-all{
+    color: var(--primary-color);
+    border: 2px solid var(--primary-color);
+    font-size: 1.125rem;
+    transition: 0.1s all;
+    background-color: transparent;
+
+}
+.list-all:hover{
+    background-color: var(--primary-color);
+    color: black;
+
+}
+.arrow-l,.arrow-r{
+    transition: 0.5s all;
+    background-color: transparent;
+    color: #364153;
+}
+.arrow-l:hover,.arrow-r:hover{
+  border: 2px solid var(--primary-color);
+  color: var(--primary-color);
+}
+ .adventure{
+    background-color: rgba(0,0,0,0.4);
+   position: absolute;
+    font-size: 0.7rem;
+    left: 15px;
+    top: -30px;
+    transition: 0.5s all;
+   
+
+} 
+.alien{
+    border: 3px solid transparent;
+    cursor: pointer;
+    transition: 0.5s all;
+    overflow: hidden;
+     border: 3px solid transparent;
+     
+}
+.alien:hover{
+    border: 3px solid var(--primary-color);
+    border-radius: 10px;
+}
+.alien img{
+    transition: 0.5s all;
+}
+.alien:hover img{
+transform: scale(1.1);
+}
+.alien:hover .adventure {
+    background-color: rgba(0,0,0,0.4);
+   position: absolute;
+    font-size: 0.7rem;
+    left: 15px;
+    top: 15px;
+  overflow:visible
+   
+}
+.multiplayer{
+position: absolute;
+top: 0px;
+left: 150px;
+
+transform: translateY(-30px);
+transition: 0.5s all;
+
+
+}
+ .alien:hover .multiplayer{
+     background-color: rgba(0,0,0,0.4);
+   position: absolute;
+    font-size: 0.7rem;
+    left: 150px;
+    top: 15px;
+   overflow: visible;
+    transform: translateY(0);
+   
+}  
+.alien h3{
+    font-size: 1.125rem;
+    position: absolute;
+    transition: 0.5s all;
+    opacity: 0;
+    left: 10px;
+    
+
+}
+.alien:hover h3{
+    transform: translateY(-50px);
+    
+    opacity: 1;
+}
+/* cars */
+.cars{
+    overflow: hidden;
+    cursor: pointer;
+    border: 3px solid transparent;
+}
+.cars img{
+    transition: 0.5s all;
+   
+}
+.cars:hover{
+    border: 3px solid var(--primary-color);
+
+}
+.cars:hover img{
+    transform: scale(1.1);
+
+}
+.sci-fi{
+    font-size: 0.7rem;
+    background-color:rgba(0,0,0,0.6);
+    position: absolute;
+    left: 120px;
+    top: -30px;
+    transition: 0.3s all;
+}
+.cars:hover .sci-fi{
+    transform: translateY(50px);
+}
+.racing{
+    font-size: 0.7rem;
+    background-color:rgba(0,0,0,0.5);
+    position: absolute;
+    left: 20px;
+    top: -30px;
+    transition:0.3s all ;
+    
+    
+}
+.cars:hover .racing{
+        transform: translateY(50px);
+
+}
+.cyber-run{
+    left: 20px;
+    font-size: 1.125rem;
+    transition: 0.3s all;
+}
+.cars:hover .cyber-run{
+transform: translateY(-60px);
+
+}
+/* spaceship */
+.spaceship{
+    cursor: pointer;
+    transition: 0.3s all;
+    overflow: hidden;
+    border: 3px solid transparent;
+}
+.spaceship:hover{
+       border: 3px solid var(--primary-color);
+ 
+}
+.action{
+    font-size: 0.8rem;
+    position: absolute;
+    top: -45px;
+    left: 20px;
+    background-color: rgba(0,0,0,0.7);
+    transition: 0.3s all;
+}
+.spaceship:hover .action{
+transform: translateY(70px);
+    
+}
+.geforce{
+    font-size: 0.8rem;
+    position: absolute;
+    left: 130px;
+    top: -45px;
+ background-color: rgba(0,0,0,0.7);
+    transition: 0.3s all;
+}
+.spaceship:hover .geforce{
+transform: translateY(70px);
+    
+}
+.spaceship h3{
+    left: 20px;
+    font-size: 1.125rem;
+    transition: 0.3s all;
+}
+.spaceship:hover h3{
+   transform: translateY(-80px);
+}
+.spaceship img{
+    transition: 0.3s all;
+}
+.spaceship:hover img{
+    transform: scale(1.1);
+
+}
+/* what we do */
+#what-we-do p:first-child,#our-team p:first-child,#contact-us p:first-child{
+    color: var(--primary-color);
+    font-size: 1rem;
+   
+}
+#what-we-do p:first-child::after,#our-team p:first-child::after,#contact-us p:first-child::after{
+position: absolute;
+content: "";
+height: 2px;
+width: 70px;
+background: linear-gradient(
+    to right,
+    rgba(203, 254, 28, 1) 0%,
+    rgba(203, 254, 28, 0.7) 40%,
+    rgba(203, 254, 28, 0.3) 70%,
+    rgba(203, 254, 28, 0) 100%
+);
+top: 10px;
+transform: translateX(10px);
+
+
+}
+#what-we-do p:first-child::before,#our-team p:first-child::before,#contact-us p:first-child::before{
+position: absolute;
+content: "";
+height: 2px;
+width: 70px;
+background: linear-gradient(
+    to left,
+    rgba(203, 254, 28, 1) 0%,
+    rgba(203, 254, 28, 0.7) 40%,
+    rgba(203, 254, 28, 0.3) 70%,
+    rgba(203, 254, 28, 0) 100%
+);
+top: 10px; 
+transform: translateX(-80px); 
+
+
+}
+#what-we-do h2,#our-team h2,#contact-us h2{
+font-family: "Days One", sans-serif;
+font-size: 3rem;
+}
+
+#what-we-do span{
+    color: var(--primary-color);
+}
+.service-title h3{
+    font-size: 1.25rem;
+
+}
+.tv-icon,.mobile-icon,.cardboard-icon,.cupes-icon,.playstation-icon,.d-icon{
+    background-color:var(--secondary-color);
+    transition: 0.5s all;
+    color: rgb(203, 254, 28,1);
+
+}
+.service-title{
+    background-color: #1a1a1a;
+    font-family: "Days One", sans-serif;
+    border: 1px solid var(--secondary-color);
+   min-height: 250px;
+   overflow: hidden;
+   
+}
+.sort-up{
+    left: -25px;
+    top: -25px;
+    transform: rotate(-45deg) translateY(0);
+    font-size: 35px;
+    transition: 0.5s all;
+    
+}
+.sort-down{
+    font-size: 35px;
+    bottom: -25px;
+    right: -25px;
+     transform: rotate(130deg)translateY(0);
+     transition: 0.5s all;
+}
+.service-title:hover .sort-up{
+    transform:rotate(-45deg) translateY(35px);
+}
+.service-title:hover .sort-down{
+    transform:rotate(130deg) translateY(35px);
+}
+.service-title:hover .tv-icon,.service-title:hover .mobile-icon,.service-title:hover .cardboard-icon,.service-title:hover .cupes-icon,.service-title:hover .playstation-icon,.service-title:hover .d-icon{
+    background-color: rgb(203, 254, 28,1);
+    color: black;
+
+}
+.service-title:hover{
+    border-color:var(--primary-color) ;
+}
+hr{
+  
+    background-color: var(--primary-color);
+    height: 3px;
+
+}
+/* logo */
+
+.carousel,.carousel2{
+    width: 100%;
+    margin-bottom: 20px;
+     
+       
+    
+}
+
+
+.track,.track2{
+    will-change: transform;
+    width: max-content;
+    animation: scroll 30s linear infinite;
+}
+.track2{
+    animation: scroll2 30s linear infinite;
+}
+.item,.item2{
+    width: 100px;
+    height: 83px;
+    flex-shrink: 0;
+    border-radius: 15px;
+    margin-right: 15px;
+    overflow: hidden;
+}
+.item img,.item2 img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+@keyframes scroll{
+    from{
+        transform: translate(0)
+    }
+    to{
+        transform: translate(-50%);
+    }
+}
+@keyframes scroll2{
+    from{
+        transform: translateX(-50%);
+    }
+    to{
+        transform: translateX(0);
+    }
+}
+/* our team */
+.identification{
+    bottom: 10px;
+    left:5px;
+   
+}
+.identification h3,#contact-us h3{
+    font-size: 1.25rem;
+    font-family: "Days One";
+   
+
+}
+.identification p:nth-child(2){
+    font-size: 0.875rem;
+    color: var(--primary-color);
+}
+.identification p:last-child{
+    font-size: 0.8rem;
+color:#9CA3AF;
+ 
+}
+
+
+.identification + span{
+    color: var(--primary-color);
+    right: 0;
+   bottom: 50px;
+    transform: rotate(91deg);
+    font-size: 0.9rem;
+}
+.img-box{
+    overflow: hidden;
+}
+ .layer{
+    width: 600px;
+    height: 600px;
+   backdrop-filter: grayscale(100%);
+   transition: 1s all;
+    cursor: pointer;
+    z-index: 2;
+ }
+ .img-box:hover .layer{
+
+transform: translateY(-800px);
+ }
+ .identification p:nth-child(3){
+    color: var(--primary-color);
+    font-size: 0.875rem;
+ }
+ /* contact us */
+ 
+.location-icon,.phone-icon,.email-icon{
+    background-color: var(--primary-color);
+    width:60px;
+    height: 60px;
+    border-radius: 50%;
+}
+.our-location,.phone-number,.email{
+    background-color: #1E2939;
+    height: 100px;
+
+}
+#contact-us{
+    background-color:#0F1420 ;
+}
+.join-community h3,#contact-us h3{
+    font-size: 1.5rem;
+    font-family: "Days One";
+
+}
+.discord-icon,.X-icon,.instgram-icon,.youtube-icon{
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    background-color: black;
+}
+.discord-icon,.X-icon,.instgram-icon,.youtube-icon{
+  color: var(--primary-color);
+  cursor: pointer;
+}
+ .discord-icon:hover, .X-icon:hover, .instgram-icon:hover, .youtube-icon:hover{
+
+  background-color: rgba(0,0,0,0.8);
+}
+.join-community{
+    background: linear-gradient(
+    90deg,
+    #C5FC27 0%,
+    #8EF056 50%,
+    #1BE072 100%
+);
+}
+textarea{
+    width: 100%;
+     min-height: 150px;
+    resize: none;
+    overflow: hidden;
+}
+textarea::placeholder{
+    color: gray;
+}
+form{
+    background-color:#1E2939 ;
+   
+}
+.form-control,.form-select{
+    background-color:#364153 ;
+    border-color:#364153 ;
+
+}
+.form-check-input{
+    border: 2px solid ;
+    width: 18px;
+    height: 18px;
+    
+}
+.form-check-input:focus{
+border-color: var(--primary-color);    
+}
+.form-check-input{
+    transform: scale(1.3);
+}
+.send-btn{
+    background-color: var(--primary-color);
+}
+.container-custom{
+    width: 90%;
+    margin: auto;
+}
+/* footer */
+
+.game-span{
+    color: var(--primary-color);
+    font-size: 1.25rem;
+}
+
+footer h4{
+    font-size: 1.25rem;
+    font-family: "Days One", sans-serif;
+
+}
+footer a{
+     text-decoration: none;
+      color: #9CA3AF;
+}
+footer a:hover{
+    color: var(--primary-color);
+   
+
+}
+footer hr{
+    background-color: #1E293B;
+   
+}
